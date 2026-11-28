@@ -513,19 +513,8 @@
         </div>
         <div class="contact-panel__form">
           <h3>Or send a message</h3>
-          <div id="hubspot-events-contact-form"></div>
-          <script charset="utf-8" type="text/javascript" src="https://js-eu1.hsforms.net/forms/embed/v2.js"></script>
-          <script>
-            hbspt.forms.create({
-              portalId: "148410884",
-              formId: "a9988348-2b93-4285-9941-4bb6f8364a87",
-              region: "eu1",
-              target: "#hubspot-events-contact-form",
-              onFormSubmitted: function () {
-                window.QUBE_FORM_SUCCESS("a9988348-2b93-4285-9941-4bb6f8364a87");
-              }
-            });
-          </script>
+          <div data-zoho-contact-form></div>
+          <script src="zoho-contact-form.js" defer></script>
         </div>
       </div>
     </div>

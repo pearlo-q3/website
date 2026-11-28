@@ -195,7 +195,10 @@
   };
   let contactFormLeadSent = false;
   window.QUBE_FORM_SUCCESS = formId => {
-    if (contactFormLeadSent || formId !== "a9988348-2b93-4285-9941-4bb6f8364a87") return;
+    if (contactFormLeadSent || ![
+      "a9988348-2b93-4285-9941-4bb6f8364a87",
+      "zoho-contact-form"
+    ].includes(formId)) return;
     contactFormLeadSent = true;
     trackLeadAction("generate_lead", { form_id: formId, location: "contact_form" });
   };
