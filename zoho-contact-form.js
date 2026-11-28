@@ -3,7 +3,7 @@
   if (!containers.length) return;
 
   const formId = "webform1067348000000804798";
-  const analyticsSrc = "https://crm.zohopublic.eu/crm/WebFormAnalyticsServeServlet?rid=7aca602292856103cb2bfdb6d2a4215ac0f6db9980f1675e569b53b1e020053fd88822feaeedceb58d9bd7898ecdc560gid55a0e50a1a2f73ce5249259ec62d09469a698f312fcb704584cc39308ede1aaegid0f904bf0b0d6dc3d214a0293c8bd958838984771c086c85f514ff53d9e6a97c9gidf4f595dd641e48a8df6ed2c80eaeb7dcfb9ee5a53283bfd8c2aed5e57c0a02ce&tw=00940b5d4dbef00cc10f30d89c2f7e5bb156290b03087504d0e324a87d763ef4&version=v2";
+  const analyticsSrc = "https://crm.zohopublic.eu/crm/WebFormAnalyticsServeServlet?rid=ad37cdf45eec3d02cc6231b37a6a6eb142eaac46b3ebe18b7cf3988864cb8e5306aebdf4952124cf6f24995d4ca17e36gid78df512368f766b5539003bc592fc4186bd77dbdc9b369b1190ed60f1f13976egid0dd1a5892a0501a72cabf6684964d43bd51024b51527ea9bb5cd46fb87d1909agid004f663fd604f24fec61e9e085328ca57c366eae5e7837ac4041b39107f70750&tw=167fa954085dc0e79451874d02a6663ff4336f486b08f1698977cf3250b910cd&version=v2";
 
   if (!document.getElementById("zoho-contact-form-styles")) {
     const style = document.createElement("style");
@@ -13,6 +13,9 @@
         width: 100%;
         max-width: 600px;
         margin: 0 auto;
+        padding: 25px;
+        box-sizing: border-box;
+        background: #F7F7F5;
         color: var(--color-text, #173b3d);
         font-family: var(--font-body, "Open Sans", Arial, sans-serif);
       }
@@ -52,8 +55,21 @@
         outline: 2px solid color-mix(in srgb, var(--color-accent, #b95835) 20%, transparent);
         outline-offset: 1px;
       }
+      .zoho-contact-privacy {
+        margin: 1rem 0;
+        font-size: .8rem;
+        line-height: 1.5;
+      }
+      .zoho-contact-privacy label {
+        display: flex;
+        align-items: flex-start;
+        gap: .6rem;
+      }
+      .zoho-contact-privacy input { flex: 0 0 auto; margin: .2rem 0 0; }
+      .zoho-contact-privacy a { color: var(--color-accent, #b95835); text-decoration: underline; }
+      .zoho-contact-privacy-error { margin: .35rem 0 0 1.45rem; color: #aa4c39; }
       .zoho-contact-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
-      .zoho-contact-actions button {
+      .zoho-contact-actions input {
         min-height: 46px;
         padding: .7rem 1.1rem;
         border: 1px solid var(--color-border, #cbd5d4);
@@ -69,6 +85,7 @@
       }
       .zoho-contact-actions .formsubmit:disabled { cursor: wait; opacity: .7; }
       .zoho-contact-actions .zoho-reset {
+        border-color: var(--color-border, #cbd5d4);
         background: transparent;
         color: var(--color-text, #173b3d);
       }
@@ -96,13 +113,12 @@
       </div>
       <form id="${formId}" name="WebToLeads${formId.slice("webform".length)}"
         action="https://crm.zoho.eu/crm/WebToLeadForm" method="POST" accept-charset="UTF-8">
-        <input type="text" style="display:none" name="xnQsjsdp" value="7f38653a9b883334a0e97743a980d81c95c79492186f11332d9907426b679ee6">
+        <input type="text" style="display:none" name="xnQsjsdp" value="23c4ede97a63e32f405338131e216b7801fa6488f6d7c0c994329cdba4fa12a7">
         <input type="hidden" name="zc_gad" id="zc_gad" value="">
-        <input type="text" style="display:none" name="xmIwtLD" value="2a4493bb213c25af54f39adf373ad1561cf67bb08aba44e63ff9f9eacae9ffb8af04784b22736ead4e2cc8bf35ec357f">
+        <input type="text" style="display:none" name="xmIwtLD" value="cc360b35594b341f98d6f3a07ea46f4fd8fb0972cc2484d9c4a55dad2b39cf947f08fb0a81c609ba7ee628cfefb623b9">
         <input type="text" style="display:none" name="actionType" value="TGVhZHM=">
         <input type="text" style="display:none" name="returnURL" value="${returnUrl.href}">
         <!-- Do not remove this code. -->
-        <div class="zoho-contact-title">Q3 website contact form</div>
         <div class="zoho-contact-field">
           <label for="First_Name">First Name <span aria-hidden="true">*</span></label>
           <input type="text" id="First_Name" name="First Name" maxlength="40" autocomplete="given-name" required>
@@ -123,6 +139,13 @@
           <label for="Description">Tell us how we can help <span aria-hidden="true">*</span></label>
           <textarea id="Description" name="Description" required></textarea>
         </div>
+        <div class="zoho-contact-privacy">
+          <label for="privacyTool1067348000000804798">
+            <input autocomplete="off" id="privacyTool1067348000000804798" type="checkbox" aria-checked="false" aria-describedby="privacyErr1067348000000804798" aria-label="Privacy Policy and Terms of Service" name="">
+            <span>I agree to the <a href="https://qubecatalyst.com/privacy.html" title="https://qubecatalyst.com/privacy.html" target="_blank" rel="noopener noreferrer">Privacy Policy and Terms of Service</a>.</span>
+          </label>
+          <div id="privacyErr1067348000000804798" class="zoho-contact-privacy-error" aria-live="polite" hidden>Please accept this</div>
+        </div>
         <input type="text" style="display:none" name="aG9uZXlwb3Q" value="">
         <div class="zoho-contact-actions">
           <input type="submit" id="formsubmit" class="formsubmit" value="Send message" aria-label="Send message">
@@ -132,6 +155,8 @@
 
     const form = container.querySelector("form");
     const success = container.querySelector(".zoho-contact-success");
+    const privacyConsent = container.querySelector("#privacyTool1067348000000804798");
+    const privacyError = container.querySelector("#privacyErr1067348000000804798");
     if (new URLSearchParams(window.location.search).get("zoho_contact_success") === "1") {
       form.hidden = true;
       success.hidden = false;
@@ -146,6 +171,15 @@
         event.preventDefault();
         return;
       }
+      if (!privacyConsent.checked) {
+        event.preventDefault();
+        privacyError.hidden = false;
+        privacyConsent.setAttribute("aria-invalid", "true");
+        privacyConsent.focus();
+        return;
+      }
+      privacyError.hidden = true;
+      privacyConsent.setAttribute("aria-invalid", "false");
       document.charset = "UTF-8";
       const params = new URLSearchParams(window.location.search);
       if (params.get("service") === "smarturl" && !form.querySelector('[name="service"]')) {
@@ -156,6 +190,12 @@
         form.append(service);
       }
       form.querySelector(".formsubmit").disabled = true;
+    });
+    privacyConsent.addEventListener("change", () => {
+      if (privacyConsent.checked) {
+        privacyError.hidden = true;
+        privacyConsent.setAttribute("aria-invalid", "false");
+      }
     });
   });
 
