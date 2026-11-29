@@ -55,19 +55,6 @@
         outline: 2px solid color-mix(in srgb, var(--color-accent, #b95835) 20%, transparent);
         outline-offset: 1px;
       }
-      .zoho-contact-privacy {
-        margin: 1rem 0;
-        font-size: .8rem;
-        line-height: 1.5;
-      }
-      .zoho-contact-privacy label {
-        display: flex;
-        align-items: flex-start;
-        gap: .6rem;
-      }
-      .zoho-contact-privacy input { flex: 0 0 auto; margin: .2rem 0 0; }
-      .zoho-contact-privacy a { color: var(--color-accent, #b95835); text-decoration: underline; }
-      .zoho-contact-privacy-error { margin: .35rem 0 0 1.45rem; color: #aa4c39; }
       .zoho-contact-optin { margin: 1rem 0; }
       .zoho-contact-optin label {
         display: flex;
@@ -163,13 +150,6 @@
             <span>Send me helpful resources</span>
           </label>
         </div>
-        <div class="zoho-contact-privacy">
-          <label for="privacyTool1067348000000804798">
-            <input autocomplete="off" id="privacyTool1067348000000804798" type="checkbox" aria-checked="false" aria-describedby="privacyErr1067348000000804798" aria-label="Privacy Policy and Terms of Service" name="">
-            <span>I agree to the <a href="https://qubecatalyst.com/privacy.html" title="https://qubecatalyst.com/privacy.html" target="_blank" rel="noopener noreferrer">Privacy Policy and Terms of Service</a>.</span>
-          </label>
-          <div id="privacyErr1067348000000804798" class="zoho-contact-privacy-error" aria-live="polite" hidden>Please accept this</div>
-        </div>
         <input type="text" style="display:none" name="aG9uZXlwb3Q" value="">
         <div class="zoho-contact-actions">
           <input type="submit" id="formsubmit" class="formsubmit" value="Send message" aria-label="Send message">
@@ -179,8 +159,6 @@
 
     const form = container.querySelector("form");
     const success = container.querySelector(".zoho-contact-success");
-    const privacyConsent = container.querySelector("#privacyTool1067348000000804798");
-    const privacyError = container.querySelector("#privacyErr1067348000000804798");
     if (new URLSearchParams(window.location.search).get("zoho_contact_success") === "1") {
       form.hidden = true;
       success.hidden = false;
@@ -195,15 +173,6 @@
         event.preventDefault();
         return;
       }
-      if (!privacyConsent.checked) {
-        event.preventDefault();
-        privacyError.hidden = false;
-        privacyConsent.setAttribute("aria-invalid", "true");
-        privacyConsent.focus();
-        return;
-      }
-      privacyError.hidden = true;
-      privacyConsent.setAttribute("aria-invalid", "false");
       document.charset = "UTF-8";
       const params = new URLSearchParams(window.location.search);
       if (params.get("service") === "smarturl" && !form.querySelector('[name="service"]')) {
@@ -214,12 +183,6 @@
         form.append(service);
       }
       form.querySelector(".formsubmit").disabled = true;
-    });
-    privacyConsent.addEventListener("change", () => {
-      if (privacyConsent.checked) {
-        privacyError.hidden = true;
-        privacyConsent.setAttribute("aria-invalid", "false");
-      }
     });
   });
 
