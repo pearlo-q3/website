@@ -3,7 +3,7 @@
   if (!containers.length) return;
 
   const formId = "webform1067348000000804798";
-  const analyticsSrc = "https://crm.zohopublic.eu/crm/WebFormAnalyticsServeServlet?rid=416bab067012e901d67afaac968e07a04897eb01f96011b0662357b4357326dfa7d9aaffb00978f8f9b49178aceb04fbgid11a83dea72dcd0c8a3a3df8d1f40b048774d3e1483ebe6fb74f0b9bfa84916bcgid0e0574eb961423861d7d286544734d524f22d49d4f1d206c944d2c0cc116bf10gid711cb5ab7d20e17e1f88ea83eef5ace0b9788b6869d8c36bceed9558966d01f1&tw=f53051f6326b5b02cca244256be821c37f92fc8bace74c50be11053b07d18de2&version=v2";
+  const analyticsSrc = "https://crm.zohopublic.eu/crm/WebFormAnalyticsServeServlet?rid=0b189607706666e9f6e940a578f8ac582058e2db01253ac45695b25ac7c48198a9d8d6e043b7d8ea51532d8ed9428762gid60cf3ceae3f8edb9493a809802ec5b369ddca2d3570f5a28751b11b5ee4877f2gid887babad259633672a7fb3e80e45ca95afbcb127cd6826cf3ed23399701d6e95gid58e92f5598c80027af2840e76cee823d41f104ff9cfe6c109928b7af88ca8ddb&tw=84206de3e7852495eecbaff4b1c98e8a20d49cc3de158d9f1d6224f66c5f4db4&version=v2";
 
   if (!document.getElementById("zoho-contact-form-styles")) {
     const style = document.createElement("style");
@@ -68,6 +68,23 @@
       .zoho-contact-privacy input { flex: 0 0 auto; margin: .2rem 0 0; }
       .zoho-contact-privacy a { color: var(--color-accent, #b95835); text-decoration: underline; }
       .zoho-contact-privacy-error { margin: .35rem 0 0 1.45rem; color: #aa4c39; }
+      .zoho-contact-optin { margin: 1rem 0; }
+      .zoho-contact-optin label {
+        display: flex;
+        align-items: flex-start;
+        gap: .6rem;
+        font-size: .9rem;
+        line-height: 1.5;
+      }
+      .zoho-contact-optin input {
+        flex: 0 0 auto;
+        width: 1rem;
+        height: 1rem;
+        min-height: 0;
+        margin: .2rem 0 0;
+        padding: 0;
+        accent-color: var(--color-primary, #173b3d);
+      }
       .zoho-contact-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
       .zoho-contact-actions input {
         min-height: 46px;
@@ -113,9 +130,9 @@
       </div>
       <form id="${formId}" name="WebToLeads${formId.slice("webform".length)}"
         action="https://crm.zoho.eu/crm/WebToLeadForm" method="POST" accept-charset="UTF-8">
-        <input type="text" style="display:none" name="xnQsjsdp" value="c908417cc5f5206a4056990c02e468f58ca393d6d484968ef6a3dd0b15d96b96">
+        <input type="text" style="display:none" name="xnQsjsdp" value="b91b720b50be71942bd5f2259de07f4538359214fce419f4bb8b333b09e16d8b">
         <input type="hidden" name="zc_gad" id="zc_gad" value="">
-        <input type="text" style="display:none" name="xmIwtLD" value="8f8812f5a30ce35b892f25c461ae6ee4d9c1e5e38118d6884e6bd0d8b38391bd761d8bcf2c870caba6829c4d4a2f009c">
+        <input type="text" style="display:none" name="xmIwtLD" value="f1cc383e69aeab2699768334563e32319f31b8a5ef034844c022026a3b90f80947036e49e5db3254e2b19bf561c972f0">
         <input type="text" style="display:none" name="actionType" value="TGVhZHM=">
         <input type="text" style="display:none" name="returnURL" value="${returnUrl.href}">
         <input type="hidden" name="Lead Source" value="Website">
@@ -139,6 +156,12 @@
         <div class="zoho-contact-field">
           <label for="Description">Tell us how we can help <span aria-hidden="true">*</span></label>
           <textarea id="Description" name="Description" required></textarea>
+        </div>
+        <div class="zoho-contact-optin">
+          <label for="LEADCF117">
+            <input type="checkbox" id="LEADCF117" name="LEADCF117" aria-label="Send me helpful resources">
+            <span>Send me helpful resources</span>
+          </label>
         </div>
         <div class="zoho-contact-privacy">
           <label for="privacyTool1067348000000804798">
