@@ -2313,3 +2313,199 @@ body.homepage .partners__item .partners__logo--compact {
   }
 }
 
+/* Events page layout: align the two engagement groups and their cards */
+.activity-page {
+  padding-block: clamp(3.5rem, 7vw, 6rem) clamp(4rem, 8vw, 7rem);
+}
+
+.activity-page > .container {
+  max-width: 1160px;
+}
+
+.activity-page .section-header {
+  max-width: 760px;
+  margin-bottom: clamp(3rem, 6vw, 5rem);
+}
+
+.activity-page .section-header .section-title {
+  max-width: 22ch;
+}
+
+.activity-group + .activity-group {
+  margin-top: clamp(4rem, 8vw, 7rem);
+  padding-top: clamp(2.5rem, 5vw, 4rem);
+  border-top: 1px solid var(--color-divider);
+}
+
+.activity-group__heading {
+  max-width: 740px;
+  margin: 0 0 clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.activity-group__heading .section-title {
+  max-width: 25ch;
+  margin-bottom: 0.75rem;
+}
+
+.activity-group__heading p {
+  max-width: 62ch;
+  line-height: 1.7;
+}
+
+.activity-group--ecosystem .activity-group__heading {
+  padding-left: clamp(1rem, 2.5vw, 1.5rem);
+  border-left: 3px solid var(--color-accent);
+}
+
+.activity-page .activity-list {
+  display: grid;
+  gap: clamp(1.25rem, 2.4vw, 2rem);
+}
+
+.activity-page .activity-card {
+  min-width: 0;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  align-items: stretch;
+  gap: clamp(1.5rem, 3.5vw, 3.25rem);
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 1px 2px rgba(23, 59, 61, 0.035);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.activity-page .activity-card:hover {
+  border-color: rgba(23, 59, 61, 0.22);
+  box-shadow: var(--shadow-md);
+}
+
+.activity-page .activity-card__image,
+.activity-page .activity-card__images {
+  min-width: 0;
+  align-self: start;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+}
+
+.activity-page .activity-card__image img,
+.activity-page .activity-card--two-images .activity-card__images img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 0;
+  background: var(--color-divider);
+}
+
+.activity-page .activity-card--two-images .activity-card__images,
+.activity-page .activity-card--she-scales .activity-card__images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.activity-page .activity-card--she-scales .activity-card__images .activity-card__image--half-size {
+  width: 100%;
+  max-width: none;
+  align-self: auto;
+}
+
+.activity-page .activity-card__content {
+  min-width: 0;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0.9rem;
+}
+
+.activity-page .activity-card__meta {
+  max-width: 100%;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  letter-spacing: 0.06em;
+}
+
+.activity-page .activity-card__title {
+  max-width: 30ch;
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+  line-height: 1.17;
+}
+
+.activity-page .activity-card__text {
+  max-width: 62ch;
+  line-height: 1.7;
+}
+
+.activity-page .activity-card__actions {
+  width: 100%;
+  margin-top: auto;
+  padding-top: 0.4rem;
+}
+
+.activity-page .activity-card__actions .btn {
+  max-width: 100%;
+  line-height: 1.35;
+  text-align: left;
+}
+
+@media (max-width: 900px) {
+  .activity-page .activity-card {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .activity-page {
+    padding-top: 3rem;
+  }
+
+  .activity-page .section-header {
+    margin-bottom: 3rem;
+  }
+
+  .activity-group + .activity-group {
+    margin-top: 3.5rem;
+    padding-top: 2.5rem;
+  }
+
+  .activity-group__heading {
+    margin-bottom: 1.5rem;
+  }
+
+  .activity-page .activity-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+    padding: 1rem;
+  }
+
+  .activity-page .activity-card__image,
+  .activity-page .activity-card__images {
+    width: 100%;
+  }
+
+  .activity-page .activity-card__content {
+    gap: 0.75rem;
+  }
+
+  .activity-page .activity-card__actions {
+    padding-top: 0.25rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .activity-page .activity-card--two-images .activity-card__images,
+  .activity-page .activity-card--she-scales .activity-card__images {
+    gap: 0.35rem;
+  }
+
+  .activity-page .activity-card__meta {
+    letter-spacing: 0.04em;
+  }
+
+  .activity-page .activity-card__actions .btn {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
