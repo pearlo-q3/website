@@ -1942,6 +1942,12 @@ body.homepage > section:not([hidden]) { padding-block: 72px; }
   background: var(--color-surface);
   box-shadow: var(--shadow-md);
 }
+.about-pearl__cta {
+  max-width: 760px;
+  margin: var(--space-8) auto 0;
+  align-items: flex-start;
+}
+.about-pearl__cta p { margin: 0; }
 
 .founder-faq__list {
   display: grid;
