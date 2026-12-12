@@ -2225,6 +2225,27 @@ body.homepage .section-header {
 }
 body.homepage .section-header .section-title { margin: 0; }
 body.homepage .testimonials { background: var(--color-surface); }
+body.homepage .early-stage-cta {
+  background: var(--color-surface);
+}
+body.homepage .early-stage-cta__inner {
+  max-width: 800px;
+  margin-inline: auto;
+  text-align: center;
+}
+body.homepage .early-stage-cta__inner .section-title {
+  margin-bottom: 16px;
+}
+body.homepage .early-stage-cta__inner p {
+  max-width: 72ch;
+  margin: 0 auto 24px;
+  color: var(--color-text-muted);
+  font-size: var(--text-lg);
+  line-height: 1.7;
+}
+body.homepage .early-stage-cta__inner .btn {
+  justify-content: center;
+}
 body.homepage .partners__item {
   height: 132px;
   min-height: 132px;
