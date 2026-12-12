@@ -24,7 +24,6 @@
 ## Key pages
 - Home: https://qubecatalyst.com/
 - Product Lab articles: https://qubecatalyst.com/lab.html
-- Traction quiz (find out which problem you have): https://tractiongrowthwithpearl.scoreapp.com
 
 ## Contact
 - Email: hello@qubecatalyst.com

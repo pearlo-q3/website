@@ -220,8 +220,6 @@
       trackLeadAction("booking_click", { location: locationName });
     } else if (/wa\.me/i.test(href) || element.classList.contains("floating-whatsapp") || element.hasAttribute("data-site-whatsapp")) {
       trackLeadAction("whatsapp_click", { location: locationName });
-    } else if (element.hasAttribute("data-sa-url") || element.classList.contains("hero__quiz-button")) {
-      trackLeadAction("quiz_open", { location: locationName });
     }
   });
   window.addEventListener("hs-form-event:on-submission:success", event => {
