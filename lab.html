@@ -163,6 +163,61 @@
       max-width: 55ch;
     }
 
+    .lab-intro {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .lab-intro__copy {
+      max-width: 760px;
+      margin: 0 auto var(--space-8);
+      color: var(--color-text-muted);
+      line-height: 1.7;
+      text-align: center;
+    }
+
+    .lab-intro__copy p + p {
+      margin-top: var(--space-4);
+    }
+
+    .lab-intro__callouts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-4);
+    }
+
+    .lab-intro__callout {
+      padding: var(--space-6);
+      border: 1px solid var(--color-border);
+      border-left: 4px solid var(--color-accent);
+      border-radius: var(--radius-md);
+      background: var(--color-surface-2);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .lab-intro__callout h2 {
+      margin-bottom: var(--space-3);
+      font-family: var(--font-display);
+      font-size: var(--text-lg);
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--color-text);
+    }
+
+    .lab-intro__callout p {
+      margin: 0;
+      color: var(--color-text-muted);
+      line-height: 1.65;
+    }
+
+    .lab-intro__callout a {
+      color: var(--color-text);
+      font-weight: 600;
+      text-decoration-color: var(--color-accent);
+      text-underline-offset: 3px;
+    }
+
     /* Sticky Filtering Controls */
     .lab-filters {
       display: flex;
@@ -208,6 +263,9 @@
 
     @media (max-width: 850px) {
       .lab-grid {
+        grid-template-columns: 1fr;
+      }
+      .lab-intro__callouts {
         grid-template-columns: 1fr;
       }
     }
@@ -377,6 +435,22 @@
     <h1>The Product Lab</h1>
     <p>Free field notes, teardowns, and frameworks for founders building from MVP to enterprise scale.
      </p>
+    <div class="lab-intro">
+      <div class="lab-intro__copy">
+        <p>I believe in supporting founders at every stage. Whether you are trying to get your first 10 users or trying to convert your first enterprise pilot, you need clarity.</p>
+        <p>Here you'll find free guides, checklists, and strategic breakdowns. I write about what I see sitting in the user's seat—from early product friction to deep-tech translation errors.</p>
+      </div>
+      <div class="lab-intro__callouts">
+        <aside class="lab-intro__callout">
+          <h2>Building early-stage?</h2>
+          <p>Grab my free <a href="https://docs.google.com/document/d/1dmt24O5JKbsUrYnyaMz0lClEoTkFbg2ojSBQARbTnI0/edit?usp=sharing" target="_blank" rel="noopener noreferrer">MVP Teardown Checklist</a> or <a href="https://docs.google.com/presentation/d/1Z3cKu1SbXFznuhs4JKeuTl-pqoQ4q8kYRfJmrHGmEEk/edit?usp=sharing" target="_blank" rel="noopener noreferrer">User Onboarding Guide</a> to get your product ready for the market.</p>
+        </aside>
+        <aside class="lab-intro__callout">
+          <h2>Stuck in Pilot Purgatory?</h2>
+          <p>If you are past MVP and hitting the enterprise scaling wall, <a href="https://pearlo-qubecatalyst47.zohobookings.eu/274118000000040057" data-site-booking>Book a Discovery Call</a> to find out if you qualify for a Commercial Translation Audit.</p>
+        </aside>
+      </div>
+    </div>
   </header>
 
   <a class="lab-featured-guide container container--wide" href="lab/why-is-no-one-using-your-app.html" aria-label="Read the guide: Why is no one using your app?">
