@@ -80,6 +80,7 @@
     return node;
   };
   document.querySelectorAll('script[type="application/ld+json"]').forEach(script => {
+    if (script.hasAttribute("data-preserve-schema")) return;
     try {
       script.textContent = JSON.stringify(normalizeSchema(JSON.parse(script.textContent)));
     } catch (_) {}
@@ -200,7 +201,12 @@
       "zoho-contact-form"
     ].includes(formId)) return;
     contactFormLeadSent = true;
-    trackLeadAction("generate_lead", { form_id: formId, location: "contact_form" });
+    trackLeadAction("generate_lead", {
+      event_category: "Contact",
+      event_label: "Tier 3 Inquiry",
+      form_id: formId,
+      location: "contact_form"
+    });
   };
   const actionLocation = element => {
     if (element.closest(".contact-topbar")) return "top_banner";
