@@ -2224,3 +2224,58 @@ body.homepage > section:not([hidden]) { padding-block: 72px; }
   .contact-topbar__whatsapp-label { display: none; }
 }
 
+/* Homepage spacing, heading rhythm and logo alignment */
+body.homepage > section > .container > .section-title {
+  margin: 0 0 clamp(20px, 2.4vw, 30px);
+}
+body.homepage #reality-check > .container > .section-title,
+body.homepage #mechanism > .container > .section-title {
+  margin-bottom: 0;
+}
+body.homepage .section-header {
+  margin-bottom: clamp(24px, 3vw, 36px);
+}
+body.homepage .section-header .section-title { margin: 0; }
+body.homepage .testimonials { background: var(--color-surface); }
+body.homepage .partners__item {
+  height: 132px;
+  min-height: 132px;
+  padding: 16px;
+  overflow: hidden;
+}
+body.homepage .partners__item img {
+  width: 100%;
+  height: 68px;
+  max-width: 176px;
+  max-height: 68px;
+  object-fit: contain;
+  object-position: center;
+}
+body.homepage .partners__item .partners__logo--compact {
+  width: 100%;
+  height: 68px;
+  max-width: 176px;
+  max-height: 68px;
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  body.homepage .partners__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 700px) {
+  body.homepage > section > .container > .section-title { margin-bottom: 22px; }
+  body.homepage #reality-check > .container > .section-title,
+  body.homepage #mechanism > .container > .section-title { margin-bottom: 0; }
+  body.homepage .section-header { margin-bottom: 24px; }
+  body.homepage .partners__item {
+    height: 112px;
+    min-height: 112px;
+    padding: 12px;
+  }
+  body.homepage .partners__item img,
+  body.homepage .partners__item .partners__logo--compact {
+    height: 62px;
+    max-height: 62px;
+  }
+}
+
