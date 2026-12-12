@@ -159,6 +159,12 @@
 
     const form = container.querySelector("form");
     const success = container.querySelector(".zoho-contact-success");
+    const submitLabel = container.dataset.submitLabel;
+    if (submitLabel) {
+      const submitButton = form.querySelector(".formsubmit");
+      submitButton.value = submitLabel;
+      submitButton.setAttribute("aria-label", submitLabel);
+    }
     if (new URLSearchParams(window.location.search).get("zoho_contact_success") === "1") {
       form.hidden = true;
       success.hidden = false;
