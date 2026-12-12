@@ -254,9 +254,7 @@
 
   const links = [
     ["Home", home],
-    ["For founders", home + "#founders"],
-    ["For scaling teams", home + "#scaling"],
-    ["For programmes", home + "#programmes"],
+    ["About", home + "#about-strategic-partner"],
     ["Testimonials", home + "#testimonials"],
     ["Product Lab", "../".repeat(directoryDepth) + "lab.html"],
     ["Events", "../".repeat(directoryDepth) + "events.html"]
