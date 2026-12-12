@@ -11,7 +11,7 @@
 - [Kill the Founder: Eliminating High-Touch SaaS Retention Fractures](https://qubecatalyst.com/lab/kill-the-founder.html): Why high-touch management hides systemic scaling flaws. Learn to configure your application to onboard and retain users entirely on its own engineering merits.
 - [What Listening to Users Actually Looks Like: Behavioral Analytics Brief](https://qubecatalyst.com/lab/listening-to-users.html): Navigating the critical variance between stated user feedback and actual product behavioral metrics. Build research loops that identify genuine product need.
 - [Vibe Code, But Make It Make Sense](https://qubecatalyst.com/lab/vibe-coding-reality-check.html): A practical one-page reality check for founders who are vibe coding an app and want to clarify the user journey, feature logic, and next step.
-- [What’s Happening](https://qubecatalyst.com/events.html): What’s happening at Qube Catalyst: product insights, founder-facing events, demos, ecosystem activity, and updates from Pearl Oguchi on technology, product quality, and responsible innovation.
+- [Speaking & Workshops](https://qubecatalyst.com/events.html): Explore Pearl Oguchi’s product strategy sessions, technology showcases, digital policy engagements, and support for early-stage founders.
 
 ## What she helps with
 - Why no one is using an app: whether it's a distribution problem (not enough of the right people know it exists) or a product problem (people arrive and leave)
