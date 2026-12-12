@@ -1,1 +1,2 @@
 - [Brand colour use](brand-colour-use.md) — Coral is a quiet brand accent that should be used alongside green and dark tones.
+- [Static route aliases](static-route-aliases.md) — `.replit` deployment rewrites do not update the Python preview server; mirror alias mappings in both.

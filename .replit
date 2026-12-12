@@ -9,6 +9,54 @@ packages = ["static-web-server", "haskellPackages.stack"]
 publicDir = "/"
 deploymentTarget = "static"
 
+[[deployment.rewrites]]
+from = "/lab"
+to = "/lab.html"
+
+[[deployment.rewrites]]
+from = "/events"
+to = "/events.html"
+
+[[deployment.rewrites]]
+from = "/why-is-no-one-using-your-app"
+to = "/lab/why-is-no-one-using-your-app.html"
+
+[[deployment.rewrites]]
+from = "/why-is-no-one-using-your-app.html"
+to = "/lab/why-is-no-one-using-your-app.html"
+
+[[deployment.rewrites]]
+from = "/why-is-no-one-using-your-app/ready-to-share.html"
+to = "/lab/why-is-no-one-using-your-app/ready-to-share.html"
+
+[[deployment.rewrites]]
+from = "/fix-churn"
+to = "/lab/fix-churn.html"
+
+[[deployment.rewrites]]
+from = "/kill-the-founder"
+to = "/lab/kill-the-founder.html"
+
+[[deployment.rewrites]]
+from = "/listening-to-users"
+to = "/lab/listening-to-users.html"
+
+[[deployment.rewrites]]
+from = "/vibe-coding-reality-check"
+to = "/lab/vibe-coding-reality-check.html"
+
+[[deployment.rewrites]]
+from = "/privacy"
+to = "/privacy.html"
+
+[[deployment.rewrites]]
+from = "/ready-to-share"
+to = "/lab/why-is-no-one-using-your-app/ready-to-share.html"
+
+[[deployment.rewrites]]
+from = "/index"
+to = "/lab/game/index.html"
+
 [workflows]
 runButton = "Project"
 

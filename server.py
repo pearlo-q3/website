@@ -1,9 +1,30 @@
 import http.server
 import socketserver
+from urllib.parse import urlsplit
 
 PORT = 5000
 
+ROUTE_ALIASES = {
+    "/lab": "/lab.html",
+    "/events": "/events.html",
+    "/why-is-no-one-using-your-app": "/lab/why-is-no-one-using-your-app.html",
+    "/why-is-no-one-using-your-app.html": "/lab/why-is-no-one-using-your-app.html",
+    "/why-is-no-one-using-your-app/ready-to-share.html": "/lab/why-is-no-one-using-your-app/ready-to-share.html",
+    "/fix-churn": "/lab/fix-churn.html",
+    "/kill-the-founder": "/lab/kill-the-founder.html",
+    "/listening-to-users": "/lab/listening-to-users.html",
+    "/vibe-coding-reality-check": "/lab/vibe-coding-reality-check.html",
+    "/privacy": "/privacy.html",
+    "/ready-to-share": "/lab/why-is-no-one-using-your-app/ready-to-share.html",
+    "/index": "/lab/game/index.html",
+}
+
 class NoCacheHandler(http.server.SimpleHTTPRequestHandler):
+    def translate_path(self, path):
+        route = urlsplit(path).path
+        path = ROUTE_ALIASES.get(route, path)
+        return super().translate_path(path)
+
     def end_headers(self):
         self.send_header("Cache-Control", "no-store, no-cache, must-revalidate")
         self.send_header("Pragma", "no-cache")
