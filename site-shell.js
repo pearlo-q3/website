@@ -261,7 +261,6 @@
   const links = [
     ["Home", home],
     ["About", home + "#about-strategic-partner"],
-    ["Testimonials", home + "#testimonials"],
     ["Product Lab", "../".repeat(directoryDepth) + "lab.html"],
     ["Events", "../".repeat(directoryDepth) + "events.html"]
   ];
