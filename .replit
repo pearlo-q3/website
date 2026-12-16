@@ -30,6 +30,10 @@ from = "/why-is-no-one-using-your-app/ready-to-share.html"
 to = "/lab/why-is-no-one-using-your-app/ready-to-share.html"
 
 [[deployment.rewrites]]
+from = "/why-is-no-one-using-your-app/interest.html"
+to = "/lab/why-is-no-one-using-your-app/interest.html"
+
+[[deployment.rewrites]]
 from = "/fix-churn"
 to = "/lab/fix-churn.html"
 
@@ -52,6 +56,10 @@ to = "/privacy.html"
 [[deployment.rewrites]]
 from = "/ready-to-share"
 to = "/lab/why-is-no-one-using-your-app/ready-to-share.html"
+
+[[deployment.rewrites]]
+from = "/interest"
+to = "/lab/why-is-no-one-using-your-app/interest.html"
 
 [[deployment.rewrites]]
 from = "/index"
