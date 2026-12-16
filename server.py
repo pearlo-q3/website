@@ -10,6 +10,7 @@ ROUTE_ALIASES = {
     "/why-is-no-one-using-your-app": "/lab/why-is-no-one-using-your-app.html",
     "/why-is-no-one-using-your-app.html": "/lab/why-is-no-one-using-your-app.html",
     "/why-is-no-one-using-your-app/ready-to-share.html": "/lab/why-is-no-one-using-your-app/ready-to-share.html",
+    "/why-is-no-one-using-your-app/reach.html": "/lab/why-is-no-one-using-your-app/reach.html",
     "/why-is-no-one-using-your-app/interest.html": "/lab/why-is-no-one-using-your-app/interest.html",
     "/fix-churn": "/lab/fix-churn.html",
     "/kill-the-founder": "/lab/kill-the-founder.html",
@@ -17,6 +18,7 @@ ROUTE_ALIASES = {
     "/vibe-coding-reality-check": "/lab/vibe-coding-reality-check.html",
     "/privacy": "/privacy.html",
     "/ready-to-share": "/lab/why-is-no-one-using-your-app/ready-to-share.html",
+    "/reach": "/lab/why-is-no-one-using-your-app/reach.html",
     "/interest": "/lab/why-is-no-one-using-your-app/interest.html",
     "/index": "/lab/game/index.html",
 }
