@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "h9ep9-Jb3_-q6m1fEfCqb"
+uri = "file://attached_assets/portrait-retouched.jpg"
+type = "image"
+title = "Retouched portrait"
+description = "Natural portrait retouch with balanced lighting and colour and a cleaner background."
+logical_id = "2812d942-2851-438f-9e3b-a66dbc7ce8ca"
+content_hash = "sha256:20837e523fa00b7428aed14ad73622a37237ba73f8a04ee20f02ec468b1798b6"
+size = 144427
+mtime_ms = 1797457770664
+storage_uri = "gcs://replit-rams-assets-riker/rams/assets/repl:f1ac619d-c33a-4802-98c2-43199a771fb5/2812d942-2851-438f-9e3b-a66dbc7ce8ca/08aba9ba-48b6-4626-b1f1-4ab779a631b9"
+storage_version_token = "1797457790421208"
+content_type = "image/jpeg"
