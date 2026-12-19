@@ -2511,9 +2511,18 @@ body.homepage .partners__item .partners__logo--compact {
 }
 
 .planning-banner {
-  margin-top: 24px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 99;
   background: #FF7043;
   color: #173b3d;
+}
+
+.planning-banner-spacer {
+  display: block;
+  width: 100%;
 }
 
 .planning-banner__inner {

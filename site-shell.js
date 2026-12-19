@@ -1,6 +1,8 @@
 (function () {
   const config = window.QUBE_SITE_CONFIG;
   if (!config) return;
+  // Set this to false after the Q1 campaign to remove the banner site-wide.
+  const PLANNING_BANNER_ENABLED = true;
 
   const digits = value => String(value).replace(/\D/g, "");
   const ukDigits = value => {
@@ -209,6 +211,7 @@
     });
   };
   const actionLocation = element => {
+    if (element.closest(".planning-banner")) return "planning_banner";
     if (element.closest(".contact-topbar")) return "top_banner";
     if (element.closest("footer")) return "footer";
     const section = element.closest("section");
@@ -222,7 +225,7 @@
     const locationName = actionLocation(element);
     if (/^tel:/i.test(href) || element.hasAttribute("data-site-phone")) {
       trackLeadAction("call_click", { location: locationName });
-    } else if (/meetings-eu1\.hubspot\.com|pearlo-qubecatalyst47\.zohobookings\.eu/i.test(href) || element.hasAttribute("data-site-booking")) {
+    } else if (/meetings-eu1\.hubspot\.com|pearlo-qubecatalyst47\.zohobookings\.eu/i.test(href) || element.hasAttribute("data-site-booking") || element.matches(".planning-banner__link")) {
       trackLeadAction("booking_click", { location: locationName });
     } else if (/wa\.me/i.test(href) || element.classList.contains("floating-whatsapp") || element.hasAttribute("data-site-whatsapp")) {
       trackLeadAction("whatsapp_click", { location: locationName });
@@ -256,6 +259,40 @@
       bookingLink.href = config.bookingUrl;
       bookingLink.textContent = config.bookingLabel;
     }
+  }
+
+  if (PLANNING_BANNER_ENABLED) {
+    const planningBanner = document.createElement("aside");
+    planningBanner.className = "planning-banner";
+    planningBanner.setAttribute("aria-label", "Before-you-hire call");
+    planningBanner.innerHTML = `<div class="planning-banner__inner">
+      <p class="planning-banner__text">Planning Q1? Before you put a product hire on the plan, fix what they’d walk into.</p>
+      <a class="planning-banner__link" href="https://zbooking.eu/SFtm6" target="_blank" rel="noopener noreferrer">Book a Before-You-Hire call</a>
+      <button class="planning-banner__dismiss" type="button" aria-label="Dismiss announcement">×</button>
+    </div>`;
+    const planningSpacer = document.createElement("div");
+    planningSpacer.className = "planning-banner-spacer";
+    planningSpacer.setAttribute("aria-hidden", "true");
+    nav.after(planningBanner, planningSpacer);
+
+    const placePlanningBanner = () => {
+      planningBanner.style.top = `${Math.ceil(nav.getBoundingClientRect().bottom)}px`;
+      planningSpacer.style.height = `${Math.ceil(planningBanner.getBoundingClientRect().height)}px`;
+    };
+    placePlanningBanner();
+    window.addEventListener("resize", placePlanningBanner);
+    let planningBannerResizeObserver;
+    if ("ResizeObserver" in window) {
+      planningBannerResizeObserver = new ResizeObserver(placePlanningBanner);
+      planningBannerResizeObserver.observe(nav);
+      planningBannerResizeObserver.observe(planningBanner);
+    }
+    planningBanner.querySelector(".planning-banner__dismiss").addEventListener("click", () => {
+      planningBannerResizeObserver?.disconnect();
+      window.removeEventListener("resize", placePlanningBanner);
+      planningBanner.remove();
+      planningSpacer.remove();
+    });
   }
 
   const links = [
