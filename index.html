@@ -19,7 +19,7 @@
           localStorage.getItem(key) === "rejected" ? "rejected" : "denied";
       } catch (_) {}
       window.dataLayer = window.dataLayer || [];
-      window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+      window.gtag = windfow.gtag || function () { window.dataLayer.push(arguments); };
       window.gtag("consent", "default", { ...denied, wait_for_update: 500 });
       if (choice === "accepted") window.gtag("consent", "update", granted);
       else if (choice === "rejected") window.gtag("consent", "update", denied);
@@ -260,11 +260,11 @@
         <div class="hero__content reveal">
           <div class="hero__eyebrow">For founders of growing deep-tech and B2B teams</div>
           <h1 class="hero__title">You hired more engineers. So why does it feel like progress has slowed?</h1>
-          <p class="hero__sub">Before your first product hire, I set up how your team makes product decisions, so the growth you've invested in actually shows up.</p>
+          <p class="hero__sub">Before your first product hire, we set up how your team makes product decisions, so the growth you've invested in actually shows up.</p>
           <p class="hero__copy">You've done the hard part. You built something customers pay for, and you've grown the team to take it further. But more people hasn't meant more getting done.</p>
           <p class="hero__copy">Maybe engineers spend more of their week on fixes, support or one-off requests than on the roadmap. Maybe decisions sit waiting until you've got time to look at them. Whatever the cause, if a third of your engineers' time goes on work that doesn't move the product forward, you're paying for a third of a team that isn't building.</p>
           <p class="hero__copy">You might be thinking about hiring a product manager. That's a six-figure hire, and if nothing else changes, they'll spend their first months working out how things get decided in your company.</p>
-          <p class="hero__copy">I'm Pearl Oguchi. I've worked in tech for 22 years, including nine at Meta leading product quality and delivery. I set up how product decisions get made and what gets built first, so your team can move without waiting on you for every call. Then I help you hire the right person and hand over to them.</p>
+          <p class="hero__copy">I'm Pearl Oguchi. I've worked in tech for 22 years, including nine at Meta leading product quality and delivery. We set up how product decisions get made and what gets built first, so your team can move without waiting on you for every call. Then I help you hire the right person and hand over to them.</p>
 
           <div class="hero__actions">
             <a class="btn btn--primary" href="https://pearlo-qubecatalyst47.zohobookings.eu/274118000000040057" data-site-booking>Book a Discovery Call</a>
@@ -315,7 +315,7 @@
           <li><strong>Your plan fits on one page,</strong> including what you've chosen not to do. When your board or investors ask what's next, you show them what shipped and what it changed for your customers and your revenue.</li>
           <li><strong>Your first product hire starts with a system that works,</strong> not a clean-up job.</li>
         </ul>
-        <p>We take three numbers at the start: how many product decisions still come to you each week, how much engineering time goes on custom work and support, and how long work takes to ship. We take them again at the end. You get the before and after in black and white, and so do your investors.</p>
+        <p>We measure the progress against the key metrics at the start and again at the end, so you can see - in black and white - and so do your investors.</p>
         <p>You built something hard. Now let's get your growing team moving as fast as you did in the early days.</p>
       </article>
     </div>
@@ -323,17 +323,24 @@
 
   <section class="lead-section lead-section--alt mechanism-section" id="mechanism">
     <div class="container">
-      <h2 class="section-title">What I Actually Do</h2>
+      <h2 class="section-title">What We Do</h2>
       <div class="mechanism__grid">
         <article class="mechanism__phase">
           <p class="mechanism__label">Phase 1</p>
           <h3>The Diagnostic</h3>
-          <p>I spend time with you, your engineers and your customers. I look at where engineering time actually goes, what customers really asked for, how product decisions get made, and where users get stuck. You get a clear picture of what's slowing you down, what to stop building and what to fix first.</p>
+          <p>I spend time with you, your engineers and your customers to find out where your money is really going. I look at how much engineering time goes on the roadmap and how much on custom work and fixes, what customers actually asked for against what got built, how product decisions get made, and where users get stuck. You get a clear picture of what's slowing you down, what to stop paying for and what to fix first, so your next calls are backed by facts. </p>
+          <p>
+     
+            <strong> We also set the baseline for the three numbers we'll judge this by: how many product decisions still come to you each week, how much engineering time goes on custom work and support, and how long work takes to ship.</strong>
+          </p>
         </article>
         <article class="mechanism__phase">
           <p class="mechanism__label">Phase 2</p>
           <h3>The Reset</h3>
-          <p>Then I stay in the room. We agree how product decisions get made, what goes on the roadmap and in what order, and what's standard product versus custom work. I work alongside your team as consultant and implementer, and transfer the product judgement so it no longer depends on you, or on me. When you're ready, I help you hire the right product person and hand over.</p>
+          <p>Then I stay in the room and we put it right. We agree how product decisions get made, what goes on the roadmap and in what order, and what's standard product versus custom work a customer should pay for. I work alongside your team as consultant and implementer, and transfer the product judgement so it no longer depends on you, or on me. Your engineering spend goes where you decide it should. When you're ready, I help you hire the right product person and hand over, so they start on something that works, not a clean-up job. 
+          </p>
+          <p><strong>Then we measure those three numbers again, so you can see exactly what your investment changed, and so can your board.</strong>
+          </p>
         </article>
       </div>
     </div>
@@ -341,11 +348,12 @@
 
   <section class="lead-section recent-work" id="recent-work">
     <div class="container">
-      <h2 class="section-title">Recent Work (The Proof)</h2>
+      <h2 class="section-title">Work in practice</h2>
       <article class="mechanism__phase recent-work__case">
-        <h3>Recent Work: A spatial-computing platform for field technicians</h3>
-        <p>When I started working with the founder, the pitch deck was full of features, the terminology was impenetrable, and the product was too complex for the technicians using it. I sat in the user's seat, found exactly where the product lost them, and turned that into clear product priorities, fixes and a story the enterprise buyer could follow.</p>
-        <p>They are now running enterprise pilots, and I'm working with the team as the demos land with prospects.</p>
+        <h3>Spatial computing for enterprise field teams: from feature-heavy pitch to two agreed pilots</h3>
+        <p>A spatial-computing company serving enterprise field teams had strong technology and clear interest from the market. The risk was spending more engineering time on features instead of getting the product in front of the people who'd pay for it.</p>
+        <p>I worked alongside the leadership team to agree the product direction, the target buyer and a 12-month roadmap. One call shaped the work. The core product had to do what it said on the tin before anything new went on top. I made the case for voice commands that work the way field engineers actually speak, not the way the software expects them to. We turned a feature-heavy pitch into a story an enterprise buyer could follow, and designed each pilot with a clear path to conversion, because a pilot that doesn't convert doesn't prove much.</p>
+        <p>They now have two enterprise pilots agreed, with more organisations actively exploring it.</p>
       </article>
     </div>
   </section>
@@ -392,10 +400,11 @@
   <section class="about-short" id="about-strategic-partner">
     <div class="container">
       <h2 class="section-title">About Pearl (The Strategic Partner)</h2>
-      <p>I started in tech 22 years ago as a software tester. My job was to sit down at a product the way a normal person would, rather than as someone who knows what’s underneath, and find where it breaks. That is where I learned to sit in the user's seat—and I've never left it.</p>
-      <p>I then spent nine years at Meta leading product quality on Facebook, Messenger, Instagram and Meta Quest—products used by billions. I’ve seen what happens when elite engineering fails to make sense to the people using it and the people buying it.</p>
-      <p>Now I work with founders of funded deep-tech and B2B companies who've hired fast and found the team slowing down. Most think they need another hire. Usually what's missing is product judgement: who decides what gets built, for whom, and why. I'll tell you what's actually wrong, even when it's not what you want to hear. Nobody likes being told their baby's ugly, so I do it kindly, and then we fix it together.</p>
-      <p>Outside client work, I founded Black Women in Tech, a community of more than 52,000 members, and I spent five years as an elected borough councillor.</p>
+      <p>I started in tech 22 years ago as a software tester. My job was to sit down at a product the way a normal person would, not someone who knows what's underneath, and find where it breaks. That's where I learned to sit in the user's seat. I've never left it.</p>
+      <p>I then spent nine years at Meta leading product quality on Facebook, Messenger, Instagram and Meta Quest, products used by billions. I've seen what happens when brilliant engineering doesn't make sense to the people using it, or the people buying it.</p>
+      <p>Now I work with founders of deep-tech and B2B companies who've hired more engineers and found progress slowing instead of speeding up. They're usually about to hire their first product person. Most think the hire is the fix. Usually the hire walks into the same system: every decision still runs through the founder, the biggest customer still pulls the roadmap, and custom work still eats the engineering time. I fix how product decisions get made and what gets built first, before the first product hire inherits the problem.</p>
+      <p>I'll tell you what's actually wrong, even when it isn't what you want to hear. Nobody likes being told their baby's ugly, so I do it kindly, and then we fix it together.</p>
+      <p>Outside client work, I founded Black Women in Tech, a community of more than 50,000 members, and spent five years as an elected borough councillor.</p>
     </div>
   </section>
 
