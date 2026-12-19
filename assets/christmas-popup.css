@@ -11,12 +11,30 @@
   border-radius: 24px;
   background: transparent;
   color: #fff;
+  opacity: 0;
+  transform: translateY(12px) scale(0.985);
+  transition: opacity 360ms ease, transform 360ms ease;
   box-shadow: 0 24px 80px rgba(0, 0, 0, 0.38);
 }
 
 .christmas-popup::backdrop {
-  background: rgba(10, 21, 21, 0.78);
+  background: rgba(10, 21, 21, 0);
   backdrop-filter: blur(3px);
+  transition: background-color 360ms ease;
+}
+
+.christmas-popup[open].is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.christmas-popup[open].is-visible::backdrop {
+  background: rgba(10, 21, 21, 0.78);
+}
+
+.christmas-popup[open].is-closing {
+  opacity: 0;
+  transform: translateY(12px) scale(0.985);
 }
 
 .christmas-popup__card {
@@ -39,24 +57,25 @@
 .snowflake {
   position: absolute;
   top: -2rem;
-  color: rgba(255, 255, 255, 0.76);
+  color: rgba(255, 255, 255, 0.96);
   font-family: Georgia, serif;
   line-height: 1;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.25);
   animation: christmas-snowfall linear infinite;
 }
 
-.snowflake--1 { left: 5%; font-size: 1rem; animation-duration: 7s; animation-delay: -4s; }
-.snowflake--2 { left: 14%; font-size: 1.4rem; animation-duration: 9s; animation-delay: -7s; opacity: .55; }
-.snowflake--3 { left: 25%; font-size: 1.1rem; animation-duration: 8s; animation-delay: -2s; opacity: .62; }
-.snowflake--4 { left: 37%; font-size: .95rem; animation-duration: 10s; animation-delay: -8s; opacity: .5; }
-.snowflake--5 { left: 48%; font-size: 1.35rem; animation-duration: 8.5s; animation-delay: -5s; opacity: .7; }
-.snowflake--6 { left: 58%; font-size: 1rem; animation-duration: 7.5s; animation-delay: -1s; opacity: .52; }
-.snowflake--7 { left: 68%; font-size: 1.25rem; animation-duration: 9.5s; animation-delay: -6s; opacity: .68; }
-.snowflake--8 { left: 77%; font-size: .9rem; animation-duration: 7.8s; animation-delay: -3s; opacity: .52; }
-.snowflake--9 { left: 86%; font-size: 1.3rem; animation-duration: 10s; animation-delay: -7.5s; opacity: .65; }
-.snowflake--10 { left: 95%; font-size: 1rem; animation-duration: 8s; animation-delay: -4.5s; opacity: .54; }
-.snowflake--11 { left: 31%; font-size: .85rem; animation-duration: 11s; animation-delay: -9s; opacity: .48; }
-.snowflake--12 { left: 72%; font-size: .9rem; animation-duration: 8.8s; animation-delay: -2.5s; opacity: .5; }
+.snowflake--1 { left: 5%; font-size: 1.2rem; animation-duration: 7s; animation-delay: -4s; }
+.snowflake--2 { left: 14%; font-size: 1.55rem; animation-duration: 9s; animation-delay: -7s; opacity: .82; }
+.snowflake--3 { left: 25%; font-size: 1.3rem; animation-duration: 8s; animation-delay: -2s; opacity: .84; }
+.snowflake--4 { left: 37%; font-size: 1.1rem; animation-duration: 10s; animation-delay: -8s; opacity: .76; }
+.snowflake--5 { left: 48%; font-size: 1.55rem; animation-duration: 8.5s; animation-delay: -5s; opacity: .9; }
+.snowflake--6 { left: 58%; font-size: 1.2rem; animation-duration: 7.5s; animation-delay: -1s; opacity: .78; }
+.snowflake--7 { left: 68%; font-size: 1.45rem; animation-duration: 9.5s; animation-delay: -6s; opacity: .9; }
+.snowflake--8 { left: 77%; font-size: 1.1rem; animation-duration: 7.8s; animation-delay: -3s; opacity: .76; }
+.snowflake--9 { left: 86%; font-size: 1.5rem; animation-duration: 10s; animation-delay: -7.5s; opacity: .87; }
+.snowflake--10 { left: 95%; font-size: 1.2rem; animation-duration: 8s; animation-delay: -4.5s; opacity: .78; }
+.snowflake--11 { left: 31%; font-size: 1rem; animation-duration: 11s; animation-delay: -9s; opacity: .75; }
+.snowflake--12 { left: 72%; font-size: 1.05rem; animation-duration: 8.8s; animation-delay: -2.5s; opacity: .78; }
 
 @keyframes christmas-snowfall {
   0% { transform: translate3d(0, -1rem, 0) rotate(0deg); }
@@ -152,18 +171,6 @@
   height: auto;
 }
 
-.christmas-popup__hat {
-  position: absolute;
-  top: -5%;
-  right: -3%;
-  width: 34%;
-  height: auto;
-  overflow: visible;
-  transform: rotate(19deg);
-  transform-origin: 50% 85%;
-  filter: drop-shadow(0 3px 2px rgba(71, 4, 15, 0.24));
-}
-
 @media (max-width: 640px) {
   .christmas-popup {
     width: min(440px, calc(100vw - 24px));
@@ -222,5 +229,10 @@
   .snowflake {
     animation: none;
     opacity: 0.45;
+  }
+
+  .christmas-popup,
+  .christmas-popup::backdrop {
+    transition: none;
   }
 }

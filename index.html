@@ -598,12 +598,7 @@
         </div>
         <div class="christmas-popup__logo-wrap">
           <div class="christmas-popup__logo">
-            <img src="assets/q3-christmas-logo.png" alt="Qube Catalyst Q3 logo" width="553" height="555" />
-            <svg class="christmas-popup__hat" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
-              <path d="M10 67C26 35 57 12 94 17c-17 17-14 32 7 49-31-9-60-9-91 1Z" fill="#c7192d" stroke="#8d1021" stroke-width="3" stroke-linejoin="round" />
-              <path d="M9 65c27-11 61-13 91-3 9 3 12 11 6 17-4 5-9 6-15 3-26-8-54-8-78 2-8 3-16-1-17-8-1-5 4-9 13-11Z" fill="#fff" stroke="#e9e7e2" stroke-width="2" />
-              <circle cx="96" cy="17" r="12" fill="#fff" stroke="#e9e7e2" stroke-width="2" />
-            </svg>
+            <img src="assets/q3-christmas-logo.png" alt="Qube Catalyst Q3 logo with a Santa hat" width="1254" height="1254" />
           </div>
         </div>
       </div>
@@ -614,16 +609,42 @@
     (function () {
       var christmasPopup = document.getElementById('christmas-popup');
       if (!christmasPopup || typeof christmasPopup.showModal !== 'function') return;
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var fadeDuration = reduceMotion ? 0 : 360;
 
       window.setTimeout(function () {
-        if (!christmasPopup.open) christmasPopup.showModal();
+        if (christmasPopup.open) return;
+        christmasPopup.showModal();
+        if (!reduceMotion) {
+          window.requestAnimationFrame(function () {
+            christmasPopup.classList.add('is-visible');
+          });
+        } else {
+          christmasPopup.classList.add('is-visible');
+        }
       }, 5000);
 
-      christmasPopup.querySelector('.christmas-popup__close').addEventListener('click', function () {
-        christmasPopup.close();
-      });
+      function dismissChristmasPopup() {
+        if (!christmasPopup.open || christmasPopup.classList.contains('is-closing')) return;
+        if (reduceMotion) {
+          christmasPopup.close();
+          return;
+        }
+        christmasPopup.classList.remove('is-visible');
+        christmasPopup.classList.add('is-closing');
+        window.setTimeout(function () {
+          if (christmasPopup.open) christmasPopup.close();
+          christmasPopup.classList.remove('is-closing');
+        }, fadeDuration);
+      }
+
+      christmasPopup.querySelector('.christmas-popup__close').addEventListener('click', dismissChristmasPopup);
       christmasPopup.addEventListener('click', function (event) {
-        if (event.target === christmasPopup) christmasPopup.close();
+        if (event.target === christmasPopup) dismissChristmasPopup();
+      });
+      christmasPopup.addEventListener('cancel', function (event) {
+        event.preventDefault();
+        dismissChristmasPopup();
       });
     })();
   </script>
