@@ -1967,6 +1967,7 @@ body.homepage > section:not([hidden]) { padding-block: 72px; }
   align-items: flex-start;
 }
 .about-pearl__cta p { margin: 0; }
+.about-pearl__cta .btn { align-self: center; }
 
 .founder-faq__list {
   display: grid;
