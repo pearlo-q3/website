@@ -3,8 +3,8 @@ name: Brand colour use
 description: The site's brand colour balance, especially its coral accent.
 ---
 
-Use the coral specified in the brand stylesheet as a quiet accent, but do not rely only on green or black. Do not substitute muted red or rose tones for the actual coral.
+Use the brand coral `#FF7043` alongside green and dark tones. Do not substitute muted red or rose tones for the actual coral.
 
-**Why:** The user said the coral had been underused or ignored, then clarified that a muted red was not the brand coral and asked for the actual stylesheet colour to be used.
+**Why:** The user specified that `#FF7043` is the brand colour after the homepage banner used the wrong coral.
 
-**How to apply:** When styling this site, check the stylesheet for the actual coral and use it as a restrained accent alongside green and dark tones.
+**How to apply:** Use this exact value whenever the site's coral brand accent is needed.
