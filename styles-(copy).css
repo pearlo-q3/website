@@ -2531,7 +2531,7 @@ body.homepage .partners__item .partners__logo--compact {
 .planning-banner__text {
   max-width: none;
   margin: 0;
-  font-size: 0.92rem;
+  font-size: 1.05rem;
   font-weight: 600;
   line-height: 1.4;
 }
@@ -2543,7 +2543,7 @@ body.homepage .partners__item .partners__logo--compact {
   border-radius: 999px;
   background: rgba(23, 59, 61, 0.1);
   color: inherit;
-  font-size: 0.88rem;
+  font-size: 1rem;
   font-weight: 700;
   line-height: 1.3;
   text-decoration: underline;
@@ -2589,11 +2589,11 @@ body.homepage .partners__item .partners__logo--compact {
 
   .planning-banner__text {
     flex-basis: 100%;
-    font-size: 0.86rem;
+    font-size: 1rem;
   }
 
   .planning-banner__link {
-    font-size: 0.82rem;
+    font-size: 0.95rem;
   }
 
   .planning-banner__dismiss {
