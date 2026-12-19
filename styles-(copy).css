@@ -2510,3 +2510,94 @@ body.homepage .partners__item .partners__logo--compact {
   }
 }
 
+.planning-banner {
+  margin-top: 24px;
+  background: #c86f62;
+  color: #173b3d;
+}
+
+.planning-banner__inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  max-width: var(--content-wide);
+  min-height: 52px;
+  margin-inline: auto;
+  padding: 0.45rem clamp(16px, 4vw, 40px);
+}
+
+.planning-banner__text {
+  max-width: none;
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.planning-banner__link {
+  flex: 0 0 auto;
+  padding: 0.38rem 0.8rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  background: rgba(23, 59, 61, 0.1);
+  color: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+.planning-banner__link:hover,
+.planning-banner__link:focus-visible {
+  background: #173b3d;
+  color: #f3f6f5;
+}
+
+.planning-banner__dismiss {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  transform: translateY(-50%);
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 1.45rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.planning-banner__dismiss:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+@media (max-width: 700px) {
+  .planning-banner__inner {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.65rem;
+    padding: 0.6rem 48px 0.6rem 16px;
+  }
+
+  .planning-banner__text {
+    flex-basis: 100%;
+    font-size: 0.86rem;
+  }
+
+  .planning-banner__link {
+    font-size: 0.82rem;
+  }
+
+  .planning-banner__dismiss {
+    right: 10px;
+  }
+}
+
