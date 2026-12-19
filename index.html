@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en-GB" data-theme="light">
 
 <head>
   <!-- Google Business Profile verification link -->
@@ -19,7 +19,7 @@
           localStorage.getItem(key) === "rejected" ? "rejected" : "denied";
       } catch (_) {}
       window.dataLayer = window.dataLayer || [];
-      window.gtag = windfow.gtag || function () { window.dataLayer.push(arguments); };
+      window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
       window.gtag("consent", "default", { ...denied, wait_for_update: 500 });
       if (choice === "accepted") window.gtag("consent", "update", granted);
       else if (choice === "rejected") window.gtag("consent", "update", denied);
@@ -62,6 +62,8 @@
     content="Pearl Oguchi helps funded deep-tech and B2B founders whose growing teams are shipping slower. Fix how product decisions get made before your first product hire." />
   <meta property="og:url" content="https://qubecatalyst.com/" />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Qube Catalyst" />
+  <meta property="og:locale" content="en_GB" />
   <meta property="og:image" content="https://qubecatalyst.com/assets/headshot.png" />
 
   <!-- Twitter -->
@@ -101,7 +103,7 @@
         "https://www.linkedin.com/in/pearl-oguchi",
         "https://g.page/r/CX-I6liI0TYUEAE"
       ],
-      "description": "Qube Catalyst translates technical brilliance into commercial reality for deep tech founders."
+      "description": "Qube Catalyst helps founders of funded deep-tech and B2B companies whose teams are shipping slower after hiring. It sets up how product decisions get made before the first product hire, then helps hire the right person and hands over."
     },
     {
       "@type": "Person",
@@ -109,27 +111,26 @@
       "name": "Pearl Oguchi",
       "url": "https://qubecatalyst.com/",
       "image": "https://qubecatalyst.com/assets/headshot.png",
-      "jobTitle": "Founder and Commercial Translation Expert",
+      "jobTitle": "Founder & Principal Consultant",
       "email": "hello@qubecatalyst.com",
       "telephone": "+44 7417 336694",
       "worksFor": { "@id": "https://qubecatalyst.com/#organization" },
       "alumniOf": { "@type": "Organization", "name": "Meta", "url": "https://meta.com" },
       "sameAs": ["https://www.linkedin.com/in/pearl-oguchi"],
-      "knowsAbout": [
-        "Deep tech commercialization",
-        "Bridging engineering and enterprise sales",
-        "Scaling B2B software",
-        "Product translation",
-        "Enterprise product adoption",
-        "Moving from custom builds to scalable software"
+        "knowsAbout": [
+        "Product decision-making in scaling teams",
+        "Product strategy and roadmaps",
+        "Hiring a first product manager",
+        "UX audits and product quality",
+        "Engineering time and custom work",
+        "Deep-tech and B2B software"
       ],
-      "description": "Pearl Oguchi helps funded deep tech founders bridge the gap between engineering and sales. She started as a software tester, spent 9 years at Meta leading product quality, and now helps founders translate technical value into paying enterprise buyers."
+      "description": "Pearl Oguchi works with founders of funded deep-tech and B2B companies who've hired more engineers but are shipping slower. She started as a software tester, spent nine years at Meta leading product quality, and sets up how product decisions get made before a company's first product hire."
     },
     {
       "@type": "Service",
-      "name": "Commercial Translation Audit",
-      "provider": { "@id": "https://qubecatalyst.com/#organization" },
-      "description": "A diagnostic to find exactly where the market is rejecting a deep tech product, followed by an intervention to transfer product judgment to the team."
+      "name": "The Diagnostic and Reset",
+      "description": "A two-phase engagement for growing deep-tech and B2B teams. The Diagnostic finds what's slowing the team down and where engineering spend is going. The Reset sets up how product decisions get made, then helps hire the first product person and hands over."
     }
   ]
 }
@@ -158,10 +159,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can you just audit our UX/UI or run some QA?",
+      "name": "Will you review our product, UX and code?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. I don't test code, and I don't do UI polish. I look at the whole product: what gets built, why, and whether customers actually use it. UX is often the symptom. If users export everything to Excel, that's a product decision problem, not a styling one."
+        "text": "Yes, and it's one of the things that sets me apart. I started as a software tester and I've spent 22 years watching how people really use software. I go through your product the way your users do, test it where it matters, and find where the friction is. I'll tell you which UI changes are worth making, and I'll look at how it's built: whether the code is efficient, and whether it follows the logic your users expect. But I don't stop at a list of fixes. UX is often the symptom. If users export everything to Excel, that's a product decision problem, not a styling one, and that's what we fix."
       }
     },
     {

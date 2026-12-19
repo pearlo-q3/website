@@ -1,6 +1,6 @@
 # Qube Catalyst (Pearl Oguchi)
 
-> Pearl Oguchi helps tech founders work out why nobody is using their app, and fix it. She has 22 years in software, starting as a QA tester, including 9 years at Meta working on product quality. She works with early-stage and newly funded founders, and with accelerators and venture programmes that support them. Based in England, working with founders everywhere.
+> Qube Catalyst helps founders of funded deep-tech and B2B companies whose teams are shipping slower after hiring. It sets up how product decisions get made before the first product hire, then helps hire the right person and hands over.
 
 ## Main resource
 - [Why is no one using your app?](https://qubecatalyst.com/lab/why-is-no-one-using-your-app.html): Pearl Oguchi's guide for founders whose app isn't getting users: how to tell a distribution problem from a product problem, and what to fix first. Six chapters, added weekly.
