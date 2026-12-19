@@ -2511,8 +2511,6 @@ body.homepage .partners__item .partners__logo--compact {
 }
 
 .planning-banner {
-  position: relative;
-  z-index: 101;
   margin-top: 24px;
   background: #FF7043;
   color: #173b3d;
