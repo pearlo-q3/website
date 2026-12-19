@@ -203,6 +203,7 @@
 
   <link rel="icon" type="image/png" href="assets/q3favicon.png" />
   <link rel="stylesheet" href="styles-(copy).css?v=32" />
+  <link rel="stylesheet" href="assets/christmas-popup.css?v=1" />
   <script src="site-config.js" defer></script>
   <script src="site-shell.js?v=2" defer></script>
 
@@ -570,6 +571,62 @@
       </div>
     </div>
   </footer>
+
+  <dialog class="christmas-popup" id="christmas-popup" aria-labelledby="christmas-popup-title">
+    <div class="christmas-popup__card">
+      <div class="christmas-popup__snow" aria-hidden="true">
+        <span class="snowflake snowflake--1">❄</span>
+        <span class="snowflake snowflake--2">❅</span>
+        <span class="snowflake snowflake--3">❄</span>
+        <span class="snowflake snowflake--4">❅</span>
+        <span class="snowflake snowflake--5">❄</span>
+        <span class="snowflake snowflake--6">❅</span>
+        <span class="snowflake snowflake--7">❄</span>
+        <span class="snowflake snowflake--8">❅</span>
+        <span class="snowflake snowflake--9">❄</span>
+        <span class="snowflake snowflake--10">❅</span>
+        <span class="snowflake snowflake--11">❄</span>
+        <span class="snowflake snowflake--12">❅</span>
+      </div>
+      <button class="christmas-popup__close" type="button" aria-label="Close Christmas message">×</button>
+      <div class="christmas-popup__content">
+        <div class="christmas-popup__copy">
+          <p class="christmas-popup__eyebrow">A message from Qube Catalyst</p>
+          <h2 id="christmas-popup-title">Happy Christmas from Qube Catalyst</h2>
+          <p>Thank you to everyone who collaborated with us in 2026 — the founders, teams and partners who trusted us with the messy middle of their products. It meant a lot.</p>
+          <p>Wishing you a proper break, a happy Christmas, and a strong 2027.</p>
+        </div>
+        <div class="christmas-popup__logo-wrap">
+          <div class="christmas-popup__logo">
+            <img src="assets/q3-christmas-logo.png" alt="Qube Catalyst Q3 logo" width="553" height="555" />
+            <svg class="christmas-popup__hat" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
+              <path d="M10 67C26 35 57 12 94 17c-17 17-14 32 7 49-31-9-60-9-91 1Z" fill="#c7192d" stroke="#8d1021" stroke-width="3" stroke-linejoin="round" />
+              <path d="M9 65c27-11 61-13 91-3 9 3 12 11 6 17-4 5-9 6-15 3-26-8-54-8-78 2-8 3-16-1-17-8-1-5 4-9 13-11Z" fill="#fff" stroke="#e9e7e2" stroke-width="2" />
+              <circle cx="96" cy="17" r="12" fill="#fff" stroke="#e9e7e2" stroke-width="2" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      var christmasPopup = document.getElementById('christmas-popup');
+      if (!christmasPopup || typeof christmasPopup.showModal !== 'function') return;
+
+      window.setTimeout(function () {
+        if (!christmasPopup.open) christmasPopup.showModal();
+      }, 5000);
+
+      christmasPopup.querySelector('.christmas-popup__close').addEventListener('click', function () {
+        christmasPopup.close();
+      });
+      christmasPopup.addEventListener('click', function (event) {
+        if (event.target === christmasPopup) christmasPopup.close();
+      });
+    })();
+  </script>
 
   <script>
     (function () {
