@@ -16,6 +16,7 @@ ROUTE_ALIASES = {
     "/kill-the-founder": "/lab/kill-the-founder.html",
     "/listening-to-users": "/lab/listening-to-users.html",
     "/vibe-coding-reality-check": "/lab/vibe-coding-reality-check.html",
+    "/why-progress-slows-after-hiring-engineers": "/lab/why-progress-slows-after-hiring-engineers.html",
     "/privacy": "/privacy.html",
     "/ready-to-share": "/lab/why-is-no-one-using-your-app/ready-to-share.html",
     "/reach": "/lab/why-is-no-one-using-your-app/reach.html",

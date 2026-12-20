@@ -54,6 +54,10 @@ from = "/vibe-coding-reality-check"
 to = "/lab/vibe-coding-reality-check.html"
 
 [[deployment.rewrites]]
+from = "/why-progress-slows-after-hiring-engineers"
+to = "/lab/why-progress-slows-after-hiring-engineers.html"
+
+[[deployment.rewrites]]
 from = "/privacy"
 to = "/privacy.html"
 

@@ -9,6 +9,7 @@
   - Chapter 3, Interest: How to tell polite from interested and get your first users to try your app. https://qubecatalyst.com/interest
 
 ## Product Lab articles
+- [We Doubled the Team and We're Shipping Slower. Why?](https://qubecatalyst.com/why-progress-slows-after-hiring-engineers): Grown your engineering team and progress slowed? It's usually how product decisions get made. What to look at before your first product hire.
 - [Preventative Retention: Fixing Software Churn Before You Launch](https://qubecatalyst.com/lab/fix-churn.html): Stop chasing 1,000 users if your software is missing its bottom. Learn how to audit your onboarding flow, eliminate cognitive friction, and fix retention before launch.
 - [Kill the Founder: Eliminating High-Touch SaaS Retention Fractures](https://qubecatalyst.com/lab/kill-the-founder.html): Why high-touch management hides systemic scaling flaws. Learn to configure your application to onboard and retain users entirely on its own engineering merits.
 - [What Listening to Users Actually Looks Like: Behavioral Analytics Brief](https://qubecatalyst.com/lab/listening-to-users.html): Navigating the critical variance between stated user feedback and actual product behavioral metrics. Build research loops that identify genuine product need.
